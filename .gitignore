@@ -1,0 +1,83 @@
+# ===== 工具/IDE 相关 =====
+SpatialStack_temp/
+.agents/
+.codex/
+.vscode/
+.idea/
+
+# ===== Python 缓存 =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+pip-wheel-metadata/
+*.so
+
+# ===== 模型权重 & Checkpoint =====
+*.safetensors
+*.bin
+*.ckpt
+*.pth
+*.pt
+checkpoint-*/
+global_step*/
+latest
+
+# ===== 训练输出目录 =====
+SpatialStack/output/
+wandb/
+
+# ===== 大型媒体文件 =====
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.webm
+
+# ===== 数据集 =====
+data
+data/
+datasets/
+*.jsonl
+*.parquet
+*.arrow
+*.hdf5
+*.h5
+*.lmdb
+
+# ===== 日志 =====
+*.log
+logs/
+runs/
+tensorboard/
+lightning_logs/
+
+# ===== 临时文件 =====
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ===== 环境 =====
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ===== 特定脚本（私有/本地配置）=====
+/SpatialStack/scripts/train/train.sh
+/SpatialStack/scripts/evaluation/
